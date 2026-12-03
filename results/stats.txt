@@ -1,0 +1,14 @@
+# Dataset Audit Stats (Recomputed from data/*.jsonl)
+
+- Model(s): gemini-3.5-flash-lite (temperature=[0.8])
+- Total seeds: 10
+- Total generated episodes: 30
+- Verifier v1 PASS: 26 / 30
+- Verifier v2 PASS: 21 / 30 (70.0%)
+- Flipped (v1 PASS -> v2 FAIL): 5
+- Kept SFT trajectories after dedupe (data/dataset_sft_pass.jsonl): 18
+- DPO preference pairs (data/dataset_dpo_pairs.jsonl): 5
+- Rejected episodes logged (data/rejected_samples.jsonl): 9
+- Seed buckets (v2): all-PASS=4 [1, 4, 7, 8], mixed=5 [0, 2, 3, 6, 9], all-FAIL=1 [5]
+- Failure reason_code breakdown: {"ERR_WRONG_OPTIONAL_QTY": 5, "ERR_NOT_SUBMITTED": 3, "ERR_WRONG_REQUIRED_QTY": 1}
+- API telemetry: calls=247, input_tokens=250603, output_tokens=10484
